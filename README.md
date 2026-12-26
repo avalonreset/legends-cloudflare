@@ -9,6 +9,8 @@
 [![dns](https://img.shields.io/badge/dns-A%20%C2%B7%20AAAA%20%C2%B7%20CNAME%20%C2%B7%20TXT%20%C2%B7%20MX%20%C2%B7%20NS-000000?style=flat-square&labelColor=000000&color=ff0000)](legends_cloudflare/dns.py)
 [![license](https://img.shields.io/github/license/avalonreset/legends-cloudflare?label=license&style=flat-square&labelColor=000000&color=666666)](LICENSE)
 
+[![CTO Legends Module](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/legends-cloudflare) **Live module spec & agent handoff:** [cto-legends.com/modules/legends-cloudflare](https://cto-legends.com/modules/legends-cloudflare) | **Free AI readiness grader:** [cto-legends.com/grade](https://cto-legends.com/grade)
+
 **Zero-dependency Cloudflare DNS, cutover audit, and hash-locked record change CLI (`legends-cloudflare`) for coding agents: audit zones and assigned nameservers, snapshot complete paginated DNS inventories, preview single-record changes with automatic orange-cloud proxy and TTL preservation, enforce SHA-256 plan locks with immediate API readback, and attach source-cited DNS migration runbooks to [`legends-empire`](https://github.com/avalonreset/legends-empire).**
 
 ![Agent Handoff](assets/cards/r1/slot-1-agent-handoff.svg)
