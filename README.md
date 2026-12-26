@@ -9,7 +9,7 @@
 [![dns](https://img.shields.io/badge/dns-A%20%C2%B7%20AAAA%20%C2%B7%20CNAME%20%C2%B7%20TXT%20%C2%B7%20MX%20%C2%B7%20NS-000000?style=flat-square&labelColor=000000&color=ff0000)](legends_cloudflare/dns.py)
 [![license](https://img.shields.io/github/license/avalonreset/legends-cloudflare?label=license&style=flat-square&labelColor=000000&color=666666)](LICENSE)
 
-[![CTO Legends Module](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/legends-cloudflare) **Live module spec & agent handoff:** [cto-legends.com/modules/legends-cloudflare](https://cto-legends.com/modules/legends-cloudflare) | **Free AI readiness grader:** [cto-legends.com/grade](https://cto-legends.com/grade)
+[![cto-legends module](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/legends-cloudflare) **Live module spec & agent handoff:** [cto-legends.com/modules/legends-cloudflare](https://cto-legends.com/modules/legends-cloudflare) | **Free AI readiness grader:** [cto-legends.com/grade](https://cto-legends.com/grade)
 
 **Zero-dependency Cloudflare DNS, cutover audit, and hash-locked record change CLI (`legends-cloudflare`) for coding agents: audit zones and assigned nameservers, snapshot complete paginated DNS inventories, preview single-record changes with automatic orange-cloud proxy and TTL preservation, enforce SHA-256 plan locks with immediate API readback, and attach source-cited DNS migration runbooks to [`legends-empire`](https://github.com/avalonreset/legends-empire).**
 
@@ -161,7 +161,7 @@ MIT License. See [LICENSE](LICENSE), [NOTICE](NOTICE), and [THIRD_PARTY_NOTICES.
 
 Paste the [agent handoff block](#top) at the top of this page into your coding agent, let it wire the `cto-legends` router skill, and speak your task in plain English.
 
-Running a company and not a terminal? Founders and operators who want this way of working applied directly to their own business stack have one route: message Avalon Reset at [cto-legends.com/dm](https://cto-legends.com/dm) or start with a 48-hour diagnostic at [cto-legends.com/home#home-offer](https://cto-legends.com/home#home-offer). The desk is async, so the conversation starts the moment you write and nobody forces you onto a sales call.
+Running a company and not a terminal? Founders and operators who want this way of working applied directly to their own business stack have one route: message Avalon Reset at [cto-legends.com/dm](https://cto-legends.com/dm). The desk is async, so the conversation starts the moment you write and nobody forces you onto a sales call.
 
 <p align="center"><a href="https://cto-legends.com/dm"><img src="assets/cards/r1/slot-7-message-avalon-reset.svg" width="100%" alt="Want this way of working applied to your own stack? Message Avalon Reset at cto-legends.com/dm"></a></p>
 
@@ -169,5 +169,5 @@ Running a company and not a terminal? Founders and operators who want this way o
 
 **Specification & benchmarks on cto-legends.com:**
 - **Module specification & architecture matrix:** [cto-legends.com/modules/legends-cloudflare](https://cto-legends.com/modules/legends-cloudflare)
-- **Related engineering dispatches:** [Hetzner vs DigitalOcean: The $850 Cloud Invoice Audit](https://cto-legends.com/blog?post=hetzner-vs-digitalocean) · [How Zapier Alternatives Bill a 500-Item Webhook Loop](https://cto-legends.com/blog?post=zapier-alternatives) · [How to Choose MCP vs CLI Tools Without Context Bloat](https://cto-legends.com/blog?post=mcp-vs-cli)
-- **Ecosystem hub:** [cto-legends.com/home](https://cto-legends.com/home)
+- **Related engineering dispatches:** [Hetzner vs DigitalOcean: The $850 Cloud Invoice Audit](https://cto-legends.com/blog/hetzner-vs-digitalocean) · [How Zapier Alternatives Bill a 500-Item Webhook Loop](https://cto-legends.com/blog/zapier-alternatives) · [How to Choose MCP vs CLI Tools Without Context Bloat](https://cto-legends.com/blog/mcp-vs-cli)
+- **Ecosystem hub:** [cto-legends.com](https://cto-legends.com/)
